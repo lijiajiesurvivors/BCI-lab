@@ -2,7 +2,7 @@
 
 [第一次交周报](CONTRIBUTING.md) · [五类笔记模板](Templates/) · [查看待审核的提交](https://github.com/BCI-Lab-jqsj2019/BCI-lab/pulls)
 
-在自己的 Fork 中新建文件，路径为 `Groups/组长用户名/你的用户名/类别/日期.md`。首次提交时，在所属小组的 README 添加个人目录链接。
+在自己的 Fork 中新建文件，路径通常为 Groups/组长用户名/你的用户名/类别/日期.md。黄智阳小组请使用小组首页列出的个人目录。若首页尚未列出你的目录，请在首次提交时添加链接。
 
 | 组长 | 小组入口 |
 | --- | --- |
@@ -11,7 +11,7 @@
 | BCI-kate | [查看成员](Groups/BCI-kate/) |
 | langanweifengxuemanman | [查看成员](Groups/langanweifengxuemanman/) |
 | dingly09 | [查看成员](Groups/dingly09/) |
-| hzy64 | [查看成员](Groups/hzy64/) |
+| 黄智阳（hzy64） | [黄智阳小组](Groups/黄智阳小组/) |
 
 ## 谁来审核
 

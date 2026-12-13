@@ -4,6 +4,8 @@
 
 ## 第一次提交
 
+**黄智阳小组**的成员请使用[小组首页](Groups/黄智阳小组/)列出的个人目录。下面示例中的 Groups/comonlyh/student01 要换成自己的实际路径，例如 Groups/黄智阳小组/23黄智阳。已有个人链接的成员可跳过添加链接这一步。
+
 1. 打开[实验室仓库](https://github.com/BCI-Lab-jqsj2019/BCI-lab)，点 **Fork → Create fork**。已有副本时，先在自己的副本点 **Sync fork → Update branch**。
 2. 打开[周报模板](Templates/03-每周周报.md)，点 **Raw** 复制内容。回到个人副本根目录，点 **Add file → Create new file**。
 3. 假设组长是 comonlyh，自己的账号是 student01，在文件名栏输入下面的完整路径。按实际情况替换组长、账号和日期，保留大小写。GitHub 会随文件一起创建目录。
